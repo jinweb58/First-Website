@@ -1,5 +1,4 @@
 console.log("JavaScript is connected!");
-
 // Header Effects Start
 const header = document.querySelector('.main-header');
 let lastScrollY = window.scrollY;
