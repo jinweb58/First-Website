@@ -1871,14 +1871,29 @@ textarea:hover {
 /* Contact Me Section End (from contact page specifically) */
 
 
+
 /* About Me Section Start (from about me page specifically) */
 .overall {
-  margin: 40px;
-  padding-top: 40px;
+  margin: 40px 20px;
+  padding-top: 30px;
   display: flex;
 }
 
 .pngimage {
   max-height: 600px;
+}
+
+.information {
+  display: block;
+  margin-top: 20px;
+  margin-left: 40px;
+  margin-right: 20px;
+  padding: 20px;
+}
+
+.information h2 {
+  font-size: 40px;
+  padding-bottom: 40px;
+  font-family: Verdana, sans-serif;
 }
 /* About Me Section End (from about me page specifically) */
